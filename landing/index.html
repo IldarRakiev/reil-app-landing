@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reil.App — Умный планировщик питания с ИИ</title>
+  <meta name="description" content="ИИ-агент планирует меню, учитывает остатки в холодильнике, формирует корзину для доставки. Один клик — и еда готова.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ═══════════════════ HERO ═══════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg"></div>
+    <div class="container hero__inner">
+      <div class="hero__badge">AI-powered nutrition</div>
+      <h1 class="hero__title">Здоровое питание —<br>это <span class="hero__accent">легко</span></h1>
+      <p class="hero__sub">
+        ИИ&#8209;агент автоматизирует всё: планирует меню, учитывает остатки
+        в&nbsp;холодильнике, формирует корзину для доставки.<br>
+        <strong>Один клик — и&nbsp;еда у двери.</strong>
+      </p>
+      <div class="hero__buttons">
+        <button class="btn btn--hero" disabled>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+          Скоро в App Store
+        </button>
+        <button class="btn btn--rustore" disabled>
+          <img src="logo/rustore.png" alt="RuStore" class="btn__icon-img">
+          Скоро в RuStore
+        </button>
+      </div>
+      <div class="hero__phone">
+        <div class="phone-mockup">
+          <div class="phone-mockup__screen">
+            <div class="phone-screen-wrap">
+              <img src="холодильник.png" alt="" class="phone-screen-bg">
+              <div class="phone-screen-overlay">
+                <img src="logo/reil.png" alt="Reil.App" class="phone-logo">
+                <span class="phone-logo-text">Reil.App</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a href="#problem" class="hero__scroll" aria-label="Scroll down">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 13l5 5 5-5M7 6l5 5 5-5"/></svg>
+    </a>
+  </section>
+
+  <!-- ═══════════════════ PROBLEM ═══════════════════ -->
+  <section class="section problem" id="problem">
+    <div class="container">
+      <h2 class="section__title fade-up">Почему планирование питания —<br>это <span class="text-salmon">стресс</span>?</h2>
+      <div class="cards cards--3">
+        <div class="card fade-up">
+          <div class="card__icon">🧠</div>
+          <h3 class="card__title">Decision fatigue</h3>
+          <p class="card__text">200+ решений в день о еде: что купить, сколько готовить, хватит ли на ужин? Мозг устаёт выбирать.</p>
+        </div>
+        <div class="card fade-up">
+          <div class="card__icon">🥦</div>
+          <h3 class="card__title">Хаос в холодильнике</h3>
+          <p class="card__text">Забит остатками - но приготовить нечего. Продукты портятся, деньги улетают в мусорку.</p>
+        </div>
+        <div class="card fade-up">
+          <div class="card__icon">⏱️</div>
+          <h3 class="card__title">Нет времени считать</h3>
+          <p class="card__text">Калории, белки, жиры, углеводы - нужен диплом диетолога, чтобы разобраться.</p>
+        </div>
+      </div>
+      <p class="problem__stat fade-up"><span class="problem__num">80%</span> бросают ЗОЖ на второй неделе</p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ SOLUTION ═══════════════════ -->
+  <section class="section solution" id="solution">
+    <div class="container">
+      <h2 class="section__title fade-up">Reil.App берёт на себя<br>весь <span class="text-accent">мозговой штурм</span></h2>
+      <p class="solution__text fade-up">
+        Генерируй план питания на&nbsp;день, выбирай блюда из&nbsp;каталога 3000+ рецептов,
+        заполняй умный холодильник - ИИ&nbsp;учтёт всё: остатки, цели, аллергены.
+        Корзина продуктов для доставки собирается автоматически, без расчётов, стресса и лишних списков.
+      </p>
+      <div class="solution__flow fade-up">
+        <div class="flow-step">
+          <div class="flow-step__num">1</div>
+          <p>Заполни анкету и&nbsp;холодильник</p>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step">
+          <div class="flow-step__num">2</div>
+          <p>ИИ составит план на&nbsp;день</p>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step">
+          <div class="flow-step__num">3</div>
+          <p>Выбери или скорректируй блюда</p>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step">
+          <div class="flow-step__num">4</div>
+          <p>Корзину собираем автоматически</p>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step">
+          <div class="flow-step__num">5</div>
+          <p>Доставка на&nbsp;дом</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FEATURES ═══════════════════ -->
+  <section class="section features" id="features">
+    <div class="container">
+      <h2 class="section__title fade-up">Что умеет <span class="text-accent">Reil.App</span></h2>
+      <div class="features__cards">
+
+        <div class="fcard fade-up">
+          <div class="fcard__icon">🧊</div>
+          <h3 class="fcard__title">Умный холодильник</h3>
+          <p class="fcard__text">Откладывай несъеденные блюда и добавляй имеющиеся продукты — ИИ подбирает блюда по твоим доступным ингредиентам и докупает недостающее.</p>
+        </div>
+
+        <div class="fcard fade-up">
+          <div class="fcard__icon">🤖</div>
+          <h3 class="fcard__title">ИИ-агент</h3>
+          <p class="fcard__text">«Собери завтрак для семьи» — корзина готова за 10 секунд. «Закажи чего-нибудь сладкого» — и такое умеет. Учитывает твои дневные нормы.</p>
+        </div>
+
+        <div class="fcard fade-up">
+          <div class="fcard__icon">📊</div>
+          <h3 class="fcard__title">Беспилотный трекинг</h3>
+          <p class="fcard__text">Гибкий учёт калорий, БЖУ, витаминов. Съел из холодильника — трекер обновился сам. Выбрал что-то из каталога — одним кликом добавил.</p>
+        </div>
+
+        <div class="fcard fade-up">
+          <div class="fcard__icon">📸</div>
+          <h3 class="fcard__title">Сканер блюд</h3>
+          <p class="fcard__text">Сфотографируй блюдо — ИИ распознает его и сразу занесёт в трекер или холодильник. Никакого ручного ввода.</p>
+        </div>
+
+        <div class="fcard fade-up">
+          <div class="fcard__icon">🎁</div>
+          <h3 class="fcard__title">Mystery Box</h3>
+          <p class="fcard__text">Необычный ингредиент или что-нибудь из мексиканской кухни — никогда не знаешь, что на этот раз. Наша модель знает твои вкусы.</p>
+        </div>
+
+        <div class="fcard fade-up">
+          <div class="fcard__icon">🍕</div>
+          <h3 class="fcard__title">Cheat Meal</h3>
+          <p class="fcard__text">Плановые «шпаргалки» без вины. ИИ скорректирует остаток дня, чтобы норма не пострадала.</p>
+        </div>
+
+        <div class="fcard fade-up">
+          <div class="fcard__icon">👨‍👩‍👧‍👦</div>
+          <h3 class="fcard__title">Семейный режим</h3>
+          <p class="fcard__text">Общий холодильник и меню для всех. Учитываются аллергии и цели каждого члена семьи.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ PRICING ═══════════════════ -->
+  <section class="section pricing" id="pricing">
+    <div class="container">
+      <h2 class="section__title fade-up">Просто и <span class="text-accent">выгодно</span></h2>
+      <div class="pricing__grid">
+        <div class="pricing-card fade-up">
+          <div class="pricing-card__header">
+            <h3 class="pricing-card__plan">Free</h3>
+            <p class="pricing-card__price">0 ₽</p>
+          </div>
+          <ul class="pricing-card__features">
+            <li>Персональные рекомендации меню</li>
+            <li>Умный холодильник</li>
+            <li>Трекер КБЖУ</li>
+            <li>Интеграция с доставкой</li>
+            <li>Каталог 3000+ блюд</li>
+          </ul>
+          <button class="btn btn--outline" disabled>Скоро</button>
+        </div>
+        <div class="pricing-card pricing-card--pro fade-up">
+          <div class="pricing-card__badge">Что-то уникальное</div>
+          <div class="pricing-card__header">
+            <h3 class="pricing-card__plan">Pro</h3>
+            <p class="pricing-card__price">449 ₽<span>/мес</span></p>
+          </div>
+          <ul class="pricing-card__features">
+            <li>Всё из Free +</li>
+            <li>ИИ-агент и повышенные лимиты</li>
+            <li>Более чуткий граф вкусов</li>
+            <li>Аргументация выбора блюд</li>
+            <li>Mystery Box и Cheat Meal</li>
+            <li>Приоритетная доставка</li>
+          </ul>
+          <button class="btn btn--primary" disabled>Скоро</button>
+        </div>
+        <div class="pricing-card pricing-card--family fade-up">
+          <div class="pricing-card__badge pricing-card__badge--family">Для семьи</div>
+          <div class="pricing-card__header">
+            <h3 class="pricing-card__plan">Family</h3>
+            <p class="pricing-card__price">699 ₽<span>/мес</span></p>
+          </div>
+          <ul class="pricing-card__features">
+            <li>Всё из Pro +</li>
+            <li>До 5 членов семьи</li>
+            <li>Гибкий трекинг для каждого</li>
+            <li>Уровни доступа и роль админа</li>
+            <li>Просмотр данных каждого участника</li>
+            <li>Общий каталог рекомендаций</li>
+          </ul>
+          <button class="btn btn--primary" disabled>Скоро</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer class="footer" id="footer">
+    <div class="container footer__inner">
+      <div class="footer__buttons">
+        <button class="btn btn--hero btn--lg" disabled>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+          Скоро в App Store
+        </button>
+        <button class="btn btn--rustore btn--lg" disabled>
+          <img src="logo/rustore.png" alt="RuStore" class="btn__icon-img btn__icon-img--lg">
+          Скоро в RuStore
+        </button>
+      </div>
+      <p class="footer__copy">Reil.App &copy; 2026. Будущее питания уже здесь.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
